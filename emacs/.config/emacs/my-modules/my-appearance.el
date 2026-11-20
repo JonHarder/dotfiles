@@ -68,6 +68,8 @@
 			 doom-themes-enable-italic t)
 	   (setq doom-monokai-classic-brighter-comments t
 			 doom-monokai-classic-comment-bg t
+
+			 doom-badger-brighter-comments t
 			 
 			 doom-gruvbox-dark-variant "hard"
 			 doom-gruvbox-brighter-comments t
