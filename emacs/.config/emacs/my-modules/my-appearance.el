@@ -97,8 +97,7 @@
 	   (when-let ((face (assq 'gnus-group-news-low-empty doom-themes-base-faces)))
 		 (setcdr face '(:inherit 'gnus-group-mail-1-empty :weight 'normal)))
 	   (doom-themes-org-config))))
-  (dolist (theme custom-enabled-themes)
-	(disable-theme theme))
+  (mapc #'disable-theme custom-enabled-themes)
   (load-theme (intern theme) t))
 
 (global-set-key (kbd "C-c t t") #'my/configure-theme)
