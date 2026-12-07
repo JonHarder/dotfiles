@@ -429,10 +429,10 @@ relative_movement_duration = 50             # Fixed duration per relative (hjkl)
 # Smooth scroll (animates scroll actions with eased chunking)
 # See https://github.com/y3owk1n/neru/blob/main/docs/CONFIGURATION.md#smooth_scroll
 [smooth_scroll]
-enabled = false                             # Enable smooth scrolling
-steps = 20                                  # Number of animation steps
+enabled = true                              # Enable smooth scrolling
+steps = 30                                  # Number of animation steps
 max_duration = 180                          # Maximum animation duration in ms
-duration_per_pixel = 1.00                   # Ms per pixel for adaptive duration
+duration_per_pixel = 2.00                   # Ms per pixel for adaptive duration
 
 # Held-key repeat (fires scroll/page/mouse-move actions repeatedly while held)
 # See https://github.com/y3owk1n/neru/blob/main/docs/CONFIGURATION.md#held_repeat
