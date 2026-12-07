@@ -14,4 +14,28 @@ using an external browser configured via the operating system."
 (global-set-key (kbd "C-c w g") #'google-this)
 (global-set-key (kbd "C-c w e") #'eww)
 
+(use-package eww
+  :bind (:map eww-mode-map
+			  ("s-[" . eww-back-url)
+			  ("s-]" . eww-forward-url))
+  :config
+  (setq eww-auto-rename-buffer 'title))
+
+(use-package shr-tag-pre-highlight
+  :defer t
+  :straight t
+  :after shr
+  :commands (shr-tag-pre-highlight)
+  :init
+  (add-to-list 'shr-external-rendering-functions '(pre . shr-tag-pre-highlight)))
+
+(use-package ace-link
+  :straight t
+  :after eww
+  :bind (:map eww-mode-map ("f" . ace-link-eww)
+			  :map help-mode-map ("f" . ace-link-help)
+			  :map Man-mode-map ("f" . ace-link-man)))
+
+(setq browse-url-browser-function #'eww-browse-url)
+
 (provide 'my-web)
