@@ -1,27 +1,17 @@
 ;; Auto-generated file; don't edit -*- mode: lisp-data -*-
-((:url "https://dev.mysql.com/doc/refman/8.4/en/create-role.html"
-	   :title
-	   "MySQL :: MySQL 8.4 Reference Manual :: 15.7.1.2 CREATE ROLE Statement"
-	   :time "Mon Oct 26 12:10:36 2026")
+((:url "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS"
+	   :title "Cross-Origin Resource Sharing (CORS) - HTTP | MDN"
+	   :time "Mon Nov 30 15:36:41 2026")
+ (:url
+  "https://emacsredux.com/blog/2026/11/27/m-n-and-the-minibuffer-future-history/"
+  :title "M-n: The Minibuffer’s Future History | Emacs Redux" :time
+  "Mon Nov 30 14:16:36 2026")
  (:url
   "https://docs.asciidoctor.org/asciidoc/latest/syntax-quick-reference/"
   :title "AsciiDoc Syntax Quick Reference | Asciidoctor Docs" :time
   "Mon Oct  5 10:00:17 2026")
  (:url
-  "https://sachachua.com/blog/2026/04/what-s-in-the-emacs-newcomers-presets-theme/"
-  :title "What's in the Emacs newcomers-presets theme? :: Sacha Chua"
-  :time "Wed Sep  2 11:49:26 2026")
- (:url "https://www.chiply.dev/post-august-emacs-carnival" :title
-	   "The Search for Knowledge: Emacs Carnival August 2026" :time
-	   "Wed Sep  2 11:48:45 2026")
- (:url
-  "https://ray-on-emacs.blogspot.com/2026/08/how-much-management-does-knowledge-need.html"
-  :title "Ray on Emacs: How Much Management Does Knowledge Need?"
-  :time "Wed Sep  2 11:48:39 2026")
- (:url
   "https://github.com/qmk/qmk_firmware/blob/master/docs/keycodes.md#start-of-content"
   :title "" :time "Fri May 22 15:38:06 2026")
  (:url "https://irreal.org/blog/?tag=emacs" :title "Emacs | Irreal"
-	   :time "Wed Oct  8 09:10:52 2025")
- (:url "https://phpstan.org/user-guide/rule-levels" :title
-	   "Rule Levels | PHPStan" :time "Wed Oct  8 09:10:31 2025"))
+	   :time "Wed Oct  8 09:10:52 2025"))
