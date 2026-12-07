@@ -19,6 +19,7 @@
 									  '(eglot-signature-eldoc-function
 										eglot-hover-eldoc-function))))
   :config
+  (setq eglot-autoshutdown t)
   (setq-default
    eglot-workspace-configuration
    '(:yaml

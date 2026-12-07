@@ -34,8 +34,9 @@
 (global-set-key (kbd "M-<down>") #'scroll-down-line)
 (global-set-key (kbd "M-<up>") #'scroll-up-line)
 
-(global-set-key (kbd "C-'") #'other-window)
-(global-set-key (kbd "s-'") #'next-window-any-frame)
+(global-set-key (kbd "C-'") #'ace-window)
+(global-set-key (kbd "C-x o") #'ace-window)
+
 
 ;; org already has a binding for "C-'", cycling to the next agenda
 ;; file. Since I have no need of this, remap it to the global binding

@@ -11,6 +11,7 @@
 		  ("http://rss.desiringgod.org/" christianity)
 		  ("https://www.jamescherti.com/category/emacs/feed" code emacs)
 		  ("https://batsov.com/atom.xml" code)
+		  ("https://www.emacsnews.com/feed.xml" code emacs)
 		  ("https://blog.rust-lang.org/feed.xml" code rust)
 		  ("https://aws.amazon.com/blogs/security/feed/" security)
 		  ("https://karthinks.com/index.xml" code emacs)

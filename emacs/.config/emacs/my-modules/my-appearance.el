@@ -26,8 +26,8 @@
 (defun my/configure-theme (package theme)
   "Configure the PACKAGE containing the desired theme THEME and then load it."
   (interactive (let* ((package (completing-read "Package: " my/theme-packages nil t))
-					  (theme (completing-read "Theme: " custom-known-themes nil t (format "%s-" package))))
-				 (list package theme)))
+		      (theme (completing-read "Theme: " custom-known-themes nil t (format "%s-" package))))
+		 (list package theme)))
   (pcase (intern package)
 	('modus
 	 (use-package modus-themes
@@ -98,9 +98,16 @@
 	   ;; which is what the cycle was working around anyway.
 	   (when-let ((face (assq 'gnus-group-news-low-empty doom-themes-base-faces)))
 		 (setcdr face '(:inherit 'gnus-group-mail-1-empty :weight 'normal)))
-	   (doom-themes-org-config))))
+	   (doom-themes-org-config)))
+	('ef
+	 (use-package ef-themes
+	   :straight t)))
   (mapc #'disable-theme custom-enabled-themes)
   (load-theme (intern theme) t))
+
+(let ((theme-package (car my-theme))
+	  (theme-name (cdr my-theme)))
+  (my/configure-theme theme-package theme-name))
 
 (global-set-key (kbd "C-c t t") #'my/configure-theme)
 
@@ -148,6 +155,7 @@
   (lin-global-mode t))
 
 (use-package spacious-padding
+  :disabled t
   :straight t
   :bind
   (("C-c t s" . #'spacious-padding-mode))

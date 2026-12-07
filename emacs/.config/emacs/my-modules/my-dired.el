@@ -44,6 +44,7 @@
 (keymap-set dired-mode-map "h" #'dired-up-directory)
 (keymap-set dired-mode-map "l" #'dired-find-file)
 (keymap-set dired-mode-map "SPC" #'dired-display-file)
+
 (defun dired-go-home ()
   (interactive)
   (dired-jump nil "~/"))
@@ -71,6 +72,11 @@
   (interactive)
   (end-of-buffer)
   (dired-next-line -1))
+
+(use-package diredfl
+  :straight t
+  :config
+  (diredfl-global-mode))
 
 (straight-use-package 'dired-preview)
 (setq dired-preview-delay 0.2)
