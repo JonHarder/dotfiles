@@ -93,7 +93,7 @@
 ;; Removing this for now as there's too many times when I don't want it to stay at the top
 ;; (add-to-list 'eshell-modules-list 'eshell-smart)
 
-(global-set-key (kbd "C-c s e") #'eshell)
+(global-set-key (kbd "C-c ; e") #'eshell)
 
 (straight-use-package 'eshell-syntax-highlighting)
 (require 'eshell-syntax-highlighting)
@@ -243,7 +243,7 @@
 (use-package shell-pop
   :straight t
   :after vterm
-  :bind (("C-c s t" . shell-pop))
+  :bind (("C-c ; ;" . shell-pop))
   :custom
   (shell-pop-universal-key "C-c s t")
   (shell-pop-window-position "bottom")

@@ -290,6 +290,7 @@
           :publishing-function #'org-publish-attachment)))
 
 (use-package org-tidy
+  :disabled t
   :straight t
   :hook
   (org-mode . org-tidy-mode)

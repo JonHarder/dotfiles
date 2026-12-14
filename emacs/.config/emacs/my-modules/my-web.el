@@ -12,12 +12,17 @@ using an external browser configured via the operating system."
     (browse-url (format "https://google.com/search?q=%s" query))))
 
 (global-set-key (kbd "C-c w g") #'google-this)
-(global-set-key (kbd "C-c w e") #'eww)
+
+(use-package elpher
+  :straight (:type git :host github :repo "emacsmirror/elpher")
+  :commands (elpher)
+  :bind (("C-c w e" . elpher)))
 
 (use-package eww
-  :bind (:map eww-mode-map
-			  ("s-[" . eww-back-url)
-			  ("s-]" . eww-forward-url))
+  :bind (("C-c w w" . eww)
+		 :map eww-mode-map
+		 ("s-[" . eww-back-url)
+		 ("s-]" . eww-forward-url))
   :config
   (setq eww-auto-rename-buffer 'title))
 

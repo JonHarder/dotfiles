@@ -118,6 +118,7 @@
   :bind
   (("C-x b" . consult-buffer)
    ("M-g i" . consult-imenu)
+   ("C-c /" . consult-line)
    ;;; this breaks loading for some reason.
    ;;; emacs complains that `org-mode-map' does not exist.
    ;; :map org-mode-map

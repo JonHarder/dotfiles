@@ -87,6 +87,7 @@
 (require 'my-vim-mode)
 (require 'my-server)
 (require 'my-ai)
+(require 'my-social)
 
 (provide 'init)
 ;;; init.el ends here

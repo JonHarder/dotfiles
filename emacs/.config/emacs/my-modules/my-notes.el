@@ -33,16 +33,19 @@
 		  "f" "Family Meetings" "~/Library/CloudStorage/Dropbox/org/wiki/family_meeting" nil t)))
   (org-mem-reset))
 
-(straight-use-package 'denote)
+(use-package denote
+  :straight t
+  :init
+  (setq denote-known-keywords '("emacs" "work" "article" "notes" "blog"))
 
-(denote-rename-buffer-mode 1)
-(setq denote-known-keywords '("emacs" "work" "article" "notes" "blog"))
+  (setq denote-directory (expand-file-name "~/Library/CloudStorage/Dropbox/org/wiki"))
 
-(setq denote-directory (expand-file-name "~/Library/CloudStorage/Dropbox/org/wiki"))
+  (setq denote-dired-directories-include-subdirectories t
+		denote-dired-directories (list denote-directory))
+  (setq denote-prompts '(title subdirectory keywords))
+  :config
+  (denote-rename-buffer-mode 1))
 
-(setq denote-dired-directories-include-subdirectories t
-      denote-dired-directories (list denote-directory))
-(setq denote-prompts '(title subdirectory keywords))
 
 ;;; Code:
 (defun denote-recently-modified (&optional last-days)
