@@ -44,7 +44,14 @@
 		denote-dired-directories (list denote-directory))
   (setq denote-prompts '(title subdirectory keywords))
   :config
-  (denote-rename-buffer-mode 1))
+  (denote-rename-buffer-mode 1)
+  :bind
+  (("C-c n n" . denote-open-or-create)
+   ("C-c n l" . denote-link)
+   ("C-c n b" . denote-backlinks)
+   ("C-c n s" . denote-sequence)
+   ("C-c n f" . denote-find-link)
+   ("C-c n g" . denote-grep)))
 
 
 ;;; Code:
