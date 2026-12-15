@@ -1,8 +1,10 @@
 ;; -*- lexical-binding: t; -*-
-(straight-use-package 'terraform-mode)
-(provide 'my-terraform-mode)
 
-(setq terraform-format-on-save t)
+(use-package terraform-mode
+  :straight t
+  :init
+  (setq terraform-format-on-save t)
+  :hook (terraform-mode . hs-minor-mode))
 
 (defun terraform-init ()
   (interactive)
