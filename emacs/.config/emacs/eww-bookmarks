@@ -1,17 +1,12 @@
 ;; Auto-generated file; don't edit -*- mode: lisp-data -*-
-((:url "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/CORS"
-	   :title "Cross-Origin Resource Sharing (CORS) - HTTP | MDN"
-	   :time "Mon Nov 30 15:36:41 2026")
- (:url
-  "https://emacsredux.com/blog/2026/11/27/m-n-and-the-minibuffer-future-history/"
-  :title "M-n: The Minibuffer’s Future History | Emacs Redux" :time
-  "Mon Nov 30 14:16:36 2026")
- (:url
-  "https://docs.asciidoctor.org/asciidoc/latest/syntax-quick-reference/"
-  :title "AsciiDoc Syntax Quick Reference | Asciidoctor Docs" :time
-  "Mon Oct  5 10:00:17 2026")
- (:url
-  "https://github.com/qmk/qmk_firmware/blob/master/docs/keycodes.md#start-of-content"
-  :title "" :time "Fri May 22 15:38:06 2026")
- (:url "https://irreal.org/blog/?tag=emacs" :title "Emacs | Irreal"
-	   :time "Wed Oct  8 09:10:52 2025"))
+((:url
+  "http://danmidwood.com/content/2014/11/21/animated-paredit.html"
+  :title "The Animated Guide to Paredit" :time
+  "Tue Dec 15 22:05:19 2026")
+ (:url "https://metaredux.com/posts/2026/12/13/neorepl-0-7.html"
+	   :title
+	   "neorepl 0.7: Structural Editing and Semantic Colors | Meta Redux"
+	   :time "Tue Dec 15 20:59:18 2026")
+ (:url "https://kickingvegas.github.io/elisp-for-python/" :title
+	   "Elisp Cheatsheet for Python Programmers" :time
+	   "Mon Dec 14 14:35:25 2026"))
