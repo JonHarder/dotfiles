@@ -67,6 +67,8 @@
 (setq flymake-allowed-file-name-masks nil)
 (use-package flycheck
   :straight t
+  :init
+  (setq flymake-show-diagnostics-at-end-of-line 'fancy)
   :config
   (global-flycheck-mode 1))
 
