@@ -49,7 +49,9 @@
   (("C-c n n" . denote-open-or-create)
    ("C-c n l" . denote-link)
    ("C-c n b" . denote-backlinks)
-   ("C-c n s" . denote-sequence)
+   ("C-c n s s" . denote-sequence)
+   ("C-c n s f" . denote-sequence-find)
+   ("C-c n s v" . denote-sequence-view-hierarchy)
    ("C-c n f" . denote-find-link)
    ("C-c n g" . denote-grep)))
 
