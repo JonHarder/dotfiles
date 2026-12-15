@@ -86,7 +86,6 @@
 (require 'my-terraform-mode)
 (require 'my-vim-mode)
 (require 'my-server)
-(require 'my-ai)
 (require 'my-social)
 
 (provide 'init)
