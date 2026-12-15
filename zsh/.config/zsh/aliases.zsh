@@ -5,6 +5,8 @@ alias c=clear
 alias plan="terraform plan"
 alias init="terraform init"
 alias apply="terraform apply"
+alias em="emacsclient -t"
+alias emg="emacsclient -c"
 
 alias k="kubectl"
 
