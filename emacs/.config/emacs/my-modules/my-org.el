@@ -226,6 +226,19 @@
 					  (org-read-date nil nil nil "Date: "))))))
 	(concat "SCHEDULED: " (format-time-string "<%Y-%m-%d %a>" time))))
 
+(defun my/org-insert-scripture (passage)
+  "Insert a typst scripture reference to PASSAGE."
+  (interactive "MPassage: ")
+  (insert (format "#+attr_typst: :ref %s" passage))
+  (newline)
+  (insert "#+begin_scripture")
+  (newline)
+  (insert "#+end_scripture")
+  (previous-line)
+  (org-return))
+
+;; (eval-after-load 'org-mode
+;;   (keymap-set org-mode-map "C-c o s" #'my/org-insert-scripture))
 
 (setq org-capture-templates
 	  `(("i" "Inbox   - things that may need attention later" entry (file "inbox.org")

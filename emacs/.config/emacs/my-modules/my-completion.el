@@ -114,16 +114,12 @@
   :config
   (setq xref-show-xrefs-function #'consult-xref)
   (with-eval-after-load 'org
-	(keymap-set org-mode-map "M-g i" #'consult-imenu))
+    (keymap-set org-mode-map "M-g i" #'consult-imenu)
+    (keymap-set org-mode-map "C-c /" #'consult-line))
   :bind
   (("C-x b" . consult-buffer)
    ("M-g i" . consult-imenu)
-   ("C-c /" . consult-line)
-   ;;; this breaks loading for some reason.
-   ;;; emacs complains that `org-mode-map' does not exist.
-   ;; :map org-mode-map
-   ;; ("M-g i" . consult-imenu)))
-   ))
+   ("C-c /" . consult-line)))
 
 (use-package consult-dir
   :straight t

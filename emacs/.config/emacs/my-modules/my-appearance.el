@@ -140,7 +140,7 @@
 			  (with-selected-frame frame
 				(set-frame-font
 				 (format "%s-%d" family height))
-				(load-theme theme t)))))
+				(load-theme (intern theme) t)))))
 
 (setq tab-bar-show 1)
 
