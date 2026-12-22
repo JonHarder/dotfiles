@@ -26,8 +26,8 @@
 (defun my/configure-theme (package theme)
   "Configure the PACKAGE containing the desired theme THEME and then load it."
   (interactive (let* ((package (completing-read "Package: " my/theme-packages nil t))
-		      (theme (completing-read "Theme: " custom-known-themes nil t (format "%s-" package))))
-		 (list package theme)))
+					  (theme (completing-read "Theme: " custom-known-themes nil t (format "%s-" package))))
+				 (list package theme)))
   (pcase (intern package)
 	('modus
 	 (use-package modus-themes
@@ -39,10 +39,11 @@
 			 modus-themes-prompts '(bold)
 			 modus-themes-bold-constructs t
 			 ;; modus-themes-common-palette-overrides modus-themes-preset-overrides-intense
-			 modus-themes-common-palette-overrides `((bg-tab-bar bg-main)
-													 (bg-tab-current bg-cyan-intense)
-													 (bg-tab-other bg-inactive)
-													 ,@modus-themes-preset-overrides-intense)
+			 modus-themes-common-palette-overrides
+			 `((bg-tab-bar bg-main)
+			   (bg-tab-current bg-cyan-intense)
+			   (bg-tab-other bg-inactive)
+			   ,@modus-themes-preset-overrides-intense)
 			 modus-themes-variable-pitch-ui nil
 			 modus-themes-italic-constructs t
 			 modus-themes-org-blocks 'gray-background

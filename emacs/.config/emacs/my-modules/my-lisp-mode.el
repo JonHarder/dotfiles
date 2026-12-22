@@ -12,5 +12,10 @@
   :straight t
   :hook emacs-lisp-mode)
 
+;; common lisp
+;; quicklisp integration
+(load (expand-file-name "~/.quicklisp/slime-helper.el"))
+(setq inferior-lisp-program "sbcl")
+
 (provide 'my-lisp-mode)
 ;;; my-lisp-mode.el ends here
