@@ -14,5 +14,7 @@
   :bind (("M-i" . change-inner)
 		 ("M-o" . change-outer)))
 
+(keymap-set text-mode-map "C-j" #'join-line)
+
 (provide 'my-editor)
 ;;; my-editor.el ends here
